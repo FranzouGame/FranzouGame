@@ -5,8 +5,7 @@
 I design and build modern web applications from front to back.  
 Passionate about clean architecture, scalable systems, and continuous learning.
 
-Currently pursuing a Bachelor in Digital Marketing & E-Commerce  
-Previously completed a BUT in Computer Science  
+Currently pursuing a Bachelor in Computer science
 
 ---
 
@@ -37,7 +36,7 @@ Previously completed a BUT in Computer Science
 
 ## 📌 Current Focus
 
-- Building full stack applications (Nuxt / Angular + Laravel / Django)
+- Building full stack applications (Nuxt/Vue & Django)
 - Improving system architecture & API design
 - Deepening DevOps knowledge (Docker & containerized environments)
 
@@ -54,5 +53,5 @@ Previously completed a BUT in Computer Science
 ## 🌍 Connect With Me
 
 🌐 Website: https://www.francoisbarlic.com  
-💼 LinkedIn: https://www.linkedin.com/in/francois-barlic  
-📧 Email: contact via LinkedIn
+💼 LinkedIn: https://www.linkedin.com/in/fran%C3%A7ois-barlic-797a102b3/  
+📧 Email: contact via LinkedIn or Website

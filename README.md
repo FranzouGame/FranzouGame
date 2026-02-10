@@ -42,14 +42,6 @@ Currently pursuing a Bachelor in Computer science
 
 ---
 
-## 📊 GitHub Stats
-
-![François's GitHub stats](https://github-readme-stats.vercel.app/api?username=FranzouGame&show_icons=true&theme=dark)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=FranzouGame&layout=compact&theme=dark)
-
----
-
 ## 🌍 Connect With Me
 
 🌐 Website: https://www.francoisbarlic.com  
